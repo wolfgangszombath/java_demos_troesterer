@@ -7,19 +7,9 @@ void main() {
     myList.add(abc);
     Visitor def = new Visitor("def", "ghi", 30, "adult");
     myList.add(def);
-    output(myList);
+    Views.output(myList);
 
 
 }
 
-public static void output(ArrayList<Object> testliste){
-    for (var myObject : testliste){
-        if (myObject instanceof Visitor) {
-            IO.println("Besucher," + myObject);
-        } else if (myObject instanceof Employee) {
-            IO.println("Mitarbeiter," + myObject);
-        }
-        else IO.println("Falscher Typ");
 
-    }
-}
