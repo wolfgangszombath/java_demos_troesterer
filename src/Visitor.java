@@ -6,6 +6,7 @@ public class Visitor extends Person{
         this.type = type;
     }
 
+
     public String getType() {
         return type;
     }

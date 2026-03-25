@@ -10,7 +10,6 @@ void main() {
     output(myList);
 
 
-
 }
 
 public static void output(ArrayList<Object> testliste){
